@@ -1,0 +1,13 @@
+<h1>Look at all these kittens!</h1>
+<ul>
+    <% @kittens.each do | kitten | %>
+        <li>
+            <%= link_to "View  #{kitten.name}", kitten_path(kitten.id) %>
+            <br>
+            <%= link_to "edit", edit_kitten_path(kitten.id) %>
+        </li>
+    <% end %>
+</ul>
+<div>
+    <%= link_to "New kitten", new_kitten_path %>
+</div>
