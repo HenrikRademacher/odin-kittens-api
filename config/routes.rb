@@ -12,4 +12,7 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   root "kittens#index"
   resources :kittens
+  namespace :api_v1 do
+    resources :kittens, defaults: { format: "json" }
+  end
 end
